@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; }
+}
+
+@layer components {
+  .card {
+    @apply bg-white border border-ink-200 rounded-2xl shadow-soft;
+  }
+  .card-hover {
+    @apply transition hover:shadow-lg hover:-translate-y-0.5;
+  }
+  .btn {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-xl font-medium text-sm transition;
+  }
+  .btn-primary {
+    @apply btn bg-gold-500 text-white hover:bg-gold-600 shadow-sm;
+  }
+  .btn-secondary {
+    @apply btn bg-white text-ink-700 border border-ink-200 hover:bg-ink-50;
+  }
+  .btn-danger {
+    @apply btn bg-crimson-500 text-white hover:bg-crimson-600 shadow-sm;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium;
+  }
+  .chip-gold   { @apply chip bg-gold-100 text-gold-700; }
+  .chip-red    { @apply chip bg-crimson-100 text-crimson-700; }
+  .chip-mute   { @apply chip bg-ink-100 text-ink-700; }
+  .chip-green  { @apply chip bg-emerald-100 text-emerald-700; }
+
+  .h-display { @apply font-display tracking-tight; }
+
+  /* Custom scrollbar (light) */
+  .nice-scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+  .nice-scroll::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 8px; }
+  .nice-scroll::-webkit-scrollbar-thumb:hover { background: #CBD5E1; }
+}
